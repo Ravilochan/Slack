@@ -6,7 +6,7 @@
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^9.3.2",
     "@testing-library/user-event": "^7.1.2",
-    "firebase": "^11.4.0",
+    "firebase": "^13.5.1",
     "md5": "^2.2.1",
     "mime-types": "^2.1.27",
     "moment": "^2.31.0",
